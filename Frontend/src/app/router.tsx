@@ -1,7 +1,7 @@
 import { Route, Routes } from 'react-router-dom';
 import type { ReactElement } from 'react';
 import ProtectedRoute from '../features/auth/components/ProtectedRoute';
-import LandingPage from '../features/landing/LandingPage';
+import LandingPage from '../features/landing/pages/LandingPage';
 
 interface RouteDefinition {
   path: string;

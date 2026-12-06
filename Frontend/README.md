@@ -13,14 +13,10 @@ Run `npm run typecheck` to check TypeScript and `npm run build` to create a prod
 
 ## Source layout
 
+- `src/main.tsx`: Vite application entry point
 - `src/app`: application composition and route registration
-- `src/components`: shared UI components
-- `src/contexts`: global React contexts
-- `src/features`: feature-specific code and future feature modules
-- `src/hooks`: reusable hooks
-- `src/lib`: external library and client configuration
-- `src/types`: shared TypeScript types
-- `src/utils`: shared helpers
-- `src/assets`: static application assets
+- `src/features/auth`: authentication context, guard, hook, and types
+- `src/features/landing/pages`: landing page
+- `src/index.css`: Tailwind CSS entry point
 
-Feature-specific components, hooks, and types belong under their feature. The initial feature folders are `auth`, `profiles`, `assessments`, `wellbeing`, `counselor-matching`, `bookings`, `payments`, `support-plans`, `community`, `chat`, `moderation`, and `notifications`. Folders without code are reserved for future implementation.
+Keep feature-specific code inside `src/features/<feature>`. Add shared components, layouts, hooks, types, or utilities when the application needs them rather than creating empty placeholders.
